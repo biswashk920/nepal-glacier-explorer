@@ -1,0 +1,7 @@
+variable,spearman_rho,p_value
+Median elevation,0.255,1.3e-47
+Top elevation,0.578,1.9e-278
+Terminus elevation,-0.179,5.1e-24
+Area,0.522,1.2e-218
+Mean slope,0.16,1.9e-19
+Northness (cos aspect),-0.077,1.7e-05

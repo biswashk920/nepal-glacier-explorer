@@ -14,4 +14,7 @@ dependencies:
   - matplotlib
   - folium
   - pyarrow
+  - xarray
+  - netcdf4
+  - earthaccess
   - ipykernel
